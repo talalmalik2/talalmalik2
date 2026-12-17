@@ -5,7 +5,7 @@ I am a student developer based in Mississauga, ON, currently bridging the gap be
 
 ---
 
-### 🚀 Featured Project: Pulse AI
+### Featured Project: Pulse AI
 **[Check out the repository here](https://github.com/talalmalik2/-Spotify-Pulse-AI)**
 * **What it is:** A music discovery engine that analyzes 50,000+ songs to find acoustic matches using **Cosine Similarity**.
 * **The Tech:** Python, Scikit-learn, Pandas, and Streamlit.
@@ -13,14 +13,14 @@ I am a student developer based in Mississauga, ON, currently bridging the gap be
 
 ---
 
-### 🛠 My Tech Stack
+### My Tech Stack
 * **Languages:** Python (Advanced), Java (OOP), C, SQL.
 * **AI & Machine Learning:** Neural Networks, Search Algorithms, Reinforcement Learning.
 * **Tools & Frameworks:** Git/GitHub, Streamlit, TensorFlow, Scikit-learn, AutoCAD.
 
 ---
 
-### 🎓 Education & Certifications
+### Education & Certifications
 * **Harvard CS50AI & CS50x Graduate:** Mastered fundamentals of computer science and artificial intelligence through intensive project-based learning.
 * **IGCSE Distinction & High Achiever Award:** Recognized for top academic performance (2022).
 * **CyberStart Canada:** Developed foundational skills in cybersecurity and ethical hacking.
